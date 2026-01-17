@@ -1,0 +1,222 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+
+body {
+    background-color: #0b0f0e;
+    color: #fff;
+}
+
+/*pseudo-classes*/
+:root {
+    --accent-text: #22C55E;
+    --dot-accent: #EAB308;
+    --dot-muted: #EF4444;
+}
+
+a {
+    text-decoration: none;
+    color: #FFFFFF;
+}
+
+a:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #1A1C1D;
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.091) 1.5px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.091) 1.5px, transparent 1px);
+
+    background-size: 25px 25px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom,
+            rgba(11, 15, 14, 0) 0%,
+            rgba(11, 15, 14, 0.3) 70%,
+            rgba(11, 15, 14, 0.7) 90%,
+            #0b0f0e 100%);
+    pointer-events: none;
+}
+
+.hero-container {
+    background-color: #0E0F0F;
+    border: 2px solid #1F2937;
+}
+
+.dots .red-circle,
+.light-orange-circle,
+.green-circle {
+    display: inline-block;
+    height: 12px;
+    width: 12px;
+    border-radius: 50%;
+}
+
+.dots .red-circle {
+    background-color: var(--dot-muted);
+}
+
+.light-orange-circle {
+    background-color: var(--dot-accent);
+}
+
+.green-circle {
+    background-color: var(--accent-text);
+}
+
+.green-p,
+.location,
+.location-icon,
+.contact-email,
+.cv,
+.social-media,
+.send-message {
+    color: var(--accent-text);
+}
+
+.job-title,
+.project-desc,
+.href-link {
+    color: #7D838C;
+}
+
+.href-link:hover {
+    color: var(--accent-text)
+}
+
+.skill {
+    background-color: #102117;
+    border: 1px solid #124127;
+}
+
+.project {
+    background-color: #161921;
+    border: 3px solid #1D232B;
+    width: 80%;
+}
+
+.features-list {
+    color: #D1D5DB;
+}
+
+.project-skill {
+    font-size: 13px;
+    background-color: #1A2437;
+    border: 1px solid #20365C;
+}
+
+.services {
+    background-color: #161921;
+}
+
+.quality-title {
+    color: var(--accent-text);
+}
+
+.card-content {
+    background-color: #1B212C;
+    border: 2px solid #374151;
+}
+
+.card-content .title {
+    color: #D1D5DB;
+}
+
+.card-content .p-content {
+    color: #9CA3AF;
+}
+
+.contact-link {
+    background-color: #10271B;
+    border: 1px solid #16542E;
+}
+
+.contact-link:hover {
+    background-color: #133924;
+    text-decoration: none;
+}
+
+.contact-details {
+    background-color: #0E1514;
+    border: 2px solid #1F2937;
+}
+
+.contact-link {
+    color: #46D279;
+    font-weight: 600;
+}
+
+.social-card {
+    background-color: #171F25;
+    border: 1px solid #283039;
+}
+
+.social-card:hover {
+    background-color: #232C33;
+}
+
+.github-icon,
+.linkedin-icon {
+    background-color: #38404B;
+    color: #4ADE80;
+    font-size: 18px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+}
+
+
+.p-github {
+    font-size: 12px;
+    color: #5D646E;
+}
+
+
+a:hover{
+    text-decoration: none;
+}
+
+.name-input,
+.email-input,
+.message-input {
+    background-color: #0C1012;
+    border: 2px solid #113521;
+    outline: none;
+}
+
+.name-input:focus,
+.email-input:focus,
+.message-input:focus {
+    border: 5px solid #23C562;
+    color: #fff;
+}
+
+
+.submit-btn {
+    background-color: #23C55E;
+    font-size: 14px;
+    padding: 12px 0;
+}
+
+.submit-btn:hover {
+    background-color: #16A34A;
+}

@@ -1,0 +1,160 @@
+@media (max-width: 991px) {
+
+    /* hero container */
+    .hero .hero-container {
+        width: 85% !important;
+    }
+
+    .job-title {
+        font-size: 15px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    /* skills wrap */
+    .skills {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    /* projects */
+    .project {
+        width: 95%;
+    }
+
+    /* contact section */
+    .contact .hero-container {
+        width: 85% !important;
+    }
+}
+
+@media (max-width: 767px) {
+
+    /* hero layout */
+    .hero {
+        padding: 40px 0;
+        min-height: auto;
+    }
+
+    .hero .hero-container {
+        width: 95% !important;
+        padding: 20px !important;
+    }
+
+    .hero .row {
+        text-align: center;
+    }
+
+    /* image center */
+    .hero img {
+        max-width: 180px;
+        margin: 20px auto 0;
+        display: block;
+    }
+
+    /* typography */
+    h1 {
+        font-size: 24px;
+    }
+
+    .job-title {
+        font-size: 14px;
+    }
+
+    /* skills */
+    .skills {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+    .skill {
+        font-size: 13px;
+        padding: 6px 10px;
+    }
+
+    /* projects */
+    .project {
+        width: 100%;
+        padding: 20px !important;
+    }
+
+    .project h3 {
+        font-size: 18px;
+    }
+
+    .project-desc {
+        font-size: 14px;
+    }
+
+    .project .d-flex {
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+    .project-skill {
+        font-size: 12px;
+        padding: 6px 10px;
+    }
+
+    /* services */
+    .services h2 {
+        font-size: 22px;
+    }
+
+    .quality-title {
+        font-size: 18px;
+        text-align: center;
+    }
+
+    .card-content {
+        padding: 20px !important;
+    }
+
+    /* contact */
+    .contact .hero-container {
+        width: 95% !important;
+        padding: 20px !important;
+    }
+
+    .contact h1 {
+        font-size: 24px;
+        text-align: center;
+    }
+
+    .contact-link {
+        word-break: break-word;
+        text-align: center;
+    }
+
+    /* social cards */
+    .social-card {
+        text-align: left;
+    }
+
+    /* form */
+    .submit-btn {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    h1 {
+        font-size: 22px;
+    }
+
+    .job-title {
+        font-size: 13px;
+    }
+
+    .project h3 {
+        font-size: 17px;
+    }
+
+    .project-desc {
+        font-size: 13px;
+    }
+}
